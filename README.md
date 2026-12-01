@@ -37,3 +37,10 @@ The Barnes-Hut algorithm uses force approximation in order to reduce the time co
 
 ## Simulation Scenario
 This simulation demonstrates the collision of two N = 4000 clusters. Particle positions and velocities are initialized randomly following a two-dimensional approximation of a Plummer sphere. The simulation is unitless and uses a timestep of dt = 0.005, threshold θ = 0.5, and softening ε = 0.05.
+
+### Animation
+The following animation produced after running the simulation shows the collision and merger of two N = 4000 clusters, up to simulation time 22.5.
+
+
+https://github.com/user-attachments/assets/a66f7c60-dc38-41c0-8677-3be78954cbbb
+
